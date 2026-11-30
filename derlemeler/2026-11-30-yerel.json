@@ -1,0 +1,40 @@
+{
+  "tarih": "2026-11-30",
+  "yazilar": [],
+  "etkinlikler": [
+    {
+      "id": "2026-11-30-nova-norda-cliff-venue-izmir-1812",
+      "baslik": "Nova Norda – Cliff Venue",
+      "tarih": "2026-12-18",
+      "saat": "20:00",
+      "sehir": "İzmir",
+      "mekan": "Cliff Venue",
+      "tur": "Konser",
+      "bilet": "https://www.gecenerdeyiz.com/etkinlikler/izmir/nova-norda-konseri-cliff-venue-2erbhw",
+      "ozet": "Nova Norda, Aralık ortasında Bornova'daki Cliff Venue'da.",
+      "aciklama": "<p>Nova Norda, 18 Aralık Cuma akşamı İzmir'e uğruyor. Grup, Bornova'daki Cliff Venue sahnesinde saat 20:00'de dinleyiciyle buluşacak.</p>",
+      "kaynaklar": [
+        {"ad": "Gece Nerdeyiz – Nova Norda Konseri, Cliff Venue", "url": "https://www.gecenerdeyiz.com/etkinlikler/izmir/nova-norda-konseri-cliff-venue-2erbhw"},
+        {"ad": "izmirmag – Nova Norda, Cliff Venue", "url": "https://izmirmag.net/etkinlik/nova-norda-18-aralik-2026-cliff-venue/"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-11-30-jakuzi-cliff-venue-izmir-1912",
+      "baslik": "Jakuzi – Cliff Venue",
+      "tarih": "2026-12-19",
+      "saat": "21:00",
+      "sehir": "İzmir",
+      "mekan": "Cliff Venue",
+      "tur": "Konser",
+      "bilet": "https://www.gecenerdeyiz.com/etkinlikler/izmir/jakuzi-konseri-cliff-venue-ydr0tb",
+      "ozet": "İstanbul'daki Blind konserinin ertesi akşamı Jakuzi İzmir'de.",
+      "aciklama": "<p>Jakuzi, 18 Aralık'taki İstanbul konserinin hemen ardından 19 Aralık Cumartesi akşamı İzmir'de. Bornova'daki Cliff Venue'da kapılar açıldıktan sonra konser saat 21:00'de başlıyor.</p>",
+      "kaynaklar": [
+        {"ad": "Gece Nerdeyiz – Jakuzi Konseri, Cliff Venue", "url": "https://www.gecenerdeyiz.com/etkinlikler/izmir/jakuzi-konseri-cliff-venue-ydr0tb"},
+        {"ad": "izmirmag – Jakuzi Konseri, Cliff Venue", "url": "https://izmirmag.net/etkinlik/jakuzi-konseri-19-aralik-2026-cliff-venue/"}
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
