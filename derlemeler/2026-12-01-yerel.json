@@ -1,0 +1,82 @@
+{
+  "tarih": "2026-12-01",
+  "yazilar": [
+    {
+      "id": "2026-12-01-batu-akdeniz-askkiran",
+      "baslik": "Batu Akdeniz'den aşka alaycı bir bakış: “Aşkkıran” yayında",
+      "ozet": "Heavy Sky'ın kurucularından Batu Akdeniz, Lavega Sound etiketiyle yeni teklisi “Aşkkıran”ı klibiyle birlikte paylaştı. Şarkıcı 4 Aralık'ta İzmir Cliff Venue'da sahnede.",
+      "icerik": "<p>Ankara kökenli şarkı yazarı <strong>Batu Akdeniz</strong>, yeni teklisi <em>Aşkkıran</em>'ı Lavega Sound etiketiyle dinleyiciye sundu. Rotka'nın 30 Kasım'daki haberine göre şarkı, aşkın insanı yıpratan tarafını ciddiyetle değil mizah ve ironiyle ele alıyor; alternatif rock çizgisinde, enerjisi yüksek bir parça olarak tanıtılıyor. Şarkıya Yaşar Mousavi'nin yönettiği bir klip de eşlik ediyor.</p><p>Söz ve müziği Akdeniz'e ait olan parçanın düzenlemesini Akdeniz, davulda Bulut Gör ve basta Aslan Istepanov birlikte yapmış; gitarları Akdeniz çalmış. Kayıtlar Retro Yapım'da Ege Baydar ve Barış Yetkin tarafından alınmış, miks ve mastering de Barış Yetkin'e ait. Yani tamamen bir stüdyo ekibinin elinden çıkmış, elle çalınmış bir rock kaydı.</p><p>Akdeniz, 2012'de kurulan ve İngilizce sözlü rock yapan Heavy Sky'ın kurucuları arasında yer alıyor; grup 2016'da <em>Dreamer</em>'ı yayımlamıştı. Solo yolculuğunda ilk albümü <em>Hayat Böyle</em>'den sonra Türkçe şarkılara ağırlık veren müzisyen, yeni şarkıları canlıda da dinletecek: 4 Aralık Cuma akşamı 21.00'de Bornova'daki Cliff Venue'da İzmirli dinleyicilerle buluşuyor.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": ["Batu Akdeniz", "Heavy Sky", "Alternatif Rock", "Yeni Tekli", "İzmir"],
+      "kaynaklar": [
+        {"ad": "Rotka – Batu Akdeniz'den “Aşkkıran”", "url": "https://rotka.org/batu-akdenizden-askin-yaralayici-yuzune-mizahi-ve-ironik-bir-bakis-askkiran/"},
+        {"ad": "İzmirmag – Batu Akdeniz, 4 Aralık 2026, Cliff Venue", "url": "https://izmirmag.net/etkinlik/batu-akdeniz-4-aralik-2026-cliff-venue/"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-01-seksendort-almanya-berlin",
+      "baslik": "Seksendört yılı Almanya'da kapatıyor: 23 Aralık'ta Berlin Kesselhaus'ta",
+      "ozet": "Seksendört, aralık sonunda Almanya'da konserler verecek; Berlin durağı 23 Aralık'ta Kulturbrauerei'deki Kesselhaus'ta. Grup öncesinde 5 Aralık'ta İzmir Ooze Venue'da.",
+      "icerik": "<p>1999'dan bu yana yolda olan <strong>Seksendört</strong>, 2026'nın son günlerini Almanya'daki dinleyicileriyle geçirecek. Berlin'in bilinen konser mekânlarından Kulturbrauerei bünyesindeki Kesselhaus, grubu 23 Aralık Çarşamba akşamı ağırlıyor; Berlin'in resmi bilet sayfası ve mvp.de'deki listeye göre konser saat 21.00'de başlıyor, biletler 48 avrodan satışta.</p><p>JamBase'deki tur listesinde Berlin'in yanı sıra 22 Aralık'ta Hannover Musikzentrum, 25 Aralık'ta Gersthofen Sound Factory ve 26 Aralık'ta Dortmund FZW de görünüyor. Bu üç tarih şimdilik yalnızca konser toplayıcı sitede yer aldığından, gitmeyi düşünenlerin mekânların kendi sayfalarından teyit etmesini öneririz.</p><p>Grup yurt dışına çıkmadan önce Türkiye'de de sahnede olacak: 5 Aralık Cumartesi akşamı İzmir Bornova'daki Ooze Venue'da çalacak. Almanya'daki Türkiyeli dinleyici kitlesine yönelik bu tür kış turneleri, yerli grupların yurt dışında düzenli sahne bulmasının en somut yollarından biri olmaya devam ediyor.</p>",
+      "kategori": "Haber",
+      "etiketler": ["Seksendört", "Almanya", "Berlin", "Turne", "Türk Rock"],
+      "kaynaklar": [
+        {"ad": "berlin.de – Seksendört, 23.12.2026", "url": "https://www.berlin.de/en/tickets/concerts/seksendoert/2026-12-23-seksendoert-af9f074c-b2c3-40f7-99d9-c7607c0adc62/"},
+        {"ad": "mvp.de – Seksendört, Kesselhaus in der Kulturbrauerei", "url": "https://www.mvp.de/berlin/veranstaltungen/seksendoert-kesselhaus-in-der-kulturbrauerei-berlin/"},
+        {"ad": "JamBase – Seksendört tur tarihleri", "url": "https://www.jambase.com/band/seksendort"},
+        {"ad": "Songkick – Seksendört, Ooze Venue", "url": "https://www.songkick.com/concerts/43487225-seksendort-at-ooze-venue"}
+      ],
+      "durum": "yayin"
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "2026-12-01-batu-akdeniz-cliff-venue-0412",
+      "baslik": "Batu Akdeniz – Cliff Venue",
+      "tarih": "2026-12-04",
+      "saat": "21:00",
+      "sehir": "İzmir",
+      "mekan": "Cliff Venue",
+      "tur": "Konser",
+      "bilet": "https://www.bubilet.com.tr/izmir/etkinlik/batu-akdeniz",
+      "ozet": "Heavy Sky'ın kurucularından Batu Akdeniz, yeni teklisi “Aşkkıran”ın ardından Bornova'da.",
+      "aciklama": "<p>Batu Akdeniz, solo şarkılarını ve yeni teklisi <em>Aşkkıran</em>'ı Bornova'daki Cliff Venue'da çalıyor. 18 yaş sınırı var.</p>",
+      "kaynaklar": [{"ad": "İzmirmag etkinlik sayfası", "url": "https://izmirmag.net/etkinlik/batu-akdeniz-4-aralik-2026-cliff-venue/"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-01-seksendort-ooze-venue-0512",
+      "baslik": "Seksendört – Ooze Venue",
+      "tarih": "2026-12-05",
+      "saat": "22:45",
+      "sehir": "İzmir",
+      "mekan": "Ooze Venue",
+      "tur": "Konser",
+      "ozet": "Seksendört, Almanya'ya gitmeden önce Bornova'da.",
+      "aciklama": "<p>1999'dan beri sahnede olan Seksendört, Bornova'daki Ooze Venue'da İzmirli dinleyicilerle buluşuyor.</p>",
+      "kaynaklar": [
+        {"ad": "Songkick – Seksendört, Ooze Venue", "url": "https://www.songkick.com/concerts/43487225-seksendort-at-ooze-venue"},
+        {"ad": "JamBase – Seksendört, Ooze Venue", "url": "https://www.jambase.com/show/seksendort-ooze-venue-20261205"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-01-seksendort-kesselhaus-berlin-2312",
+      "baslik": "Seksendört – Kesselhaus Berlin",
+      "tarih": "2026-12-23",
+      "saat": "21:00",
+      "sehir": "Berlin",
+      "mekan": "Kesselhaus in der Kulturbrauerei",
+      "tur": "Konser",
+      "bilet": "https://www.berlin.de/en/tickets/concerts/seksendoert/2026-12-23-seksendoert-af9f074c-b2c3-40f7-99d9-c7607c0adc62/",
+      "ozet": "Seksendört'ün Almanya turnesinin Berlin durağı.",
+      "aciklama": "<p>Seksendört, Almanya'daki aralık konserlerinin Berlin ayağında Kulturbrauerei'deki Kesselhaus'ta. Biletler 48 avrodan başlıyor.</p>",
+      "kaynaklar": [
+        {"ad": "mvp.de etkinlik sayfası", "url": "https://www.mvp.de/berlin/veranstaltungen/seksendoert-kesselhaus-in-der-kulturbrauerei-berlin/"},
+        {"ad": "berlin.de bilet sayfası", "url": "https://www.berlin.de/en/tickets/concerts/seksendoert/2026-12-23-seksendoert-af9f074c-b2c3-40f7-99d9-c7607c0adc62/"}
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
