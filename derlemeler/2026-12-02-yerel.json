@@ -1,0 +1,36 @@
+{
+  "tarih": "2026-12-02",
+  "yazilar": [
+    {
+      "id": "2026-12-02-taner-ongur-cok-sey-oldu",
+      "baslik": "Moğollar'ın basçısı Taner Öngür'den bilgi kirliliğine karşı yeni tekli: “Çok Şey Oldu”",
+      "ozet": "Moğollar'ın basçısı Taner Öngür, kendi adıyla yayımladığı yeni teklisi “Çok Şey Oldu”da modern hayatın telaşına ve haber bombardımanına odaklanıyor.",
+      "icerik": "<p>Anadolu rock'ın köklü gruplarından Moğollar'ın bas gitaristi Taner Öngür, kendi adıyla yeni bir tekli yayımladı. <em>Çok Şey Oldu</em> adlı şarkı 1 Aralık itibarıyla dijital platformlarda dinlenebiliyor.</p><p>Öngür'ün anlatımına göre şarkının çıkış noktası, gün boyu iyi ve kötü haberle, bitmeyen bilgi akışıyla yorulan zihinlerin bir nefes alma arayışı. Şarkı önce modern hayatın karmaşasını çiziyor, ardından yağmur sonrası bulutların arasında, yerden yüksekte bir sessizliğe sığınıyor; kapanışta ise neşeli bir dans çağrısıyla bitiyor.</p><p>Yarım asrı aşan bir sahne ve stüdyo deneyimine sahip bir müzisyenin bugün hâlâ yeni şarkı üretmesi, sahnenin genç kuşakları için de ilham verici. Şarkının prodüksiyon ve müzisyen kadrosuna dair ayrıntılar henüz paylaşılmadı; teklinin Öngür'ün yeni bir çalışmanın habercisi olup olmadığını da zamanla göreceğiz.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": ["Taner Öngür", "Moğollar", "Anadolu Rock", "Yeni Tekli"],
+      "kaynaklar": [
+        {"ad": "Rotka", "url": "https://rotka.org/taner-ongurden-dunyasinin-kosturmacasina-ve-yogun-bilgi-kirliligine-odaklanan-yeni-sarki-cok-sey-oldu/"},
+        {"ad": "Spotify", "url": "https://open.spotify.com/album/4pVXa4O9TWes1YxkgxeFEk"}
+      ],
+      "durum": "yayin"
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "2026-12-02-sufle-dorock-xl-0601",
+      "baslik": "Sufle – Dorock XL",
+      "tarih": "2027-01-06",
+      "saat": "22:00",
+      "sehir": "İstanbul",
+      "mekan": "Dorock XL",
+      "tur": "Konser",
+      "bilet": "https://songkick.com/concerts/43522702-sufle-at-dorock-xl",
+      "ozet": "Sufle yeni yılın ilk haftasında Kadıköy'de.",
+      "aciklama": "<p>Sufle, 6 Ocak 2027 Çarşamba akşamı Kadıköy'deki Dorock XL'de sahne alıyor. Kapılar 22:00'de açılıyor; biletler Ticketmaster üzerinden satışta.</p>",
+      "kaynaklar": [
+        {"ad": "Songkick", "url": "https://songkick.com/concerts/43522702-sufle-at-dorock-xl"}
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
