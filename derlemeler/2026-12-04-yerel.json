@@ -1,0 +1,47 @@
+{
+  "tarih": "2026-12-04",
+  "yazilar": [],
+  "etkinlikler": [
+    {
+      "id": "2026-12-04-son-feci-bisiklet-yangin-kucukciftlik-0512",
+      "baslik": "Son Feci Bisiklet, Yangın – KüçükÇiftlik Park",
+      "tarih": "2026-12-05",
+      "saat": "14:00",
+      "sehir": "İstanbul",
+      "mekan": "KüçükÇiftlik Park",
+      "tur": "Konser",
+      "bilet": "https://konserbilet.com/etkinlikler/yeni-yil-kasabasi-son-feci-bisiklet-yangin-kucukciftlik-park-2026-12-05-biletix",
+      "ozet": "Yeni Yıl Kasabası kapsamında gündüz konseri.",
+      "aciklama": "<p>2011'de Ankara'da kurulan alternatif rock grubu Son Feci Bisiklet, KüçükÇiftlik Park'ın Yeni Yıl Kasabası etkinlikleri kapsamında Yangın ile aynı programda sahne alıyor.</p>",
+      "kaynaklar": [{"ad": "Konserbilet etkinlik sayfası", "url": "https://konserbilet.com/etkinlikler/yeni-yil-kasabasi-son-feci-bisiklet-yangin-kucukciftlik-park-2026-12-05-biletix"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-04-sehinsah-ooze-izmir-2512",
+      "baslik": "Şehinşah – Ooze Venue",
+      "tarih": "2026-12-25",
+      "sehir": "İzmir",
+      "mekan": "Ooze Venue",
+      "tur": "Konser",
+      "bilet": "https://izmirmag.net/etkinlik/sehinsah-konseri-25-aralik-2026-ooze-venue/",
+      "ozet": "Şehinşah Noel akşamı Bornova'da.",
+      "aciklama": "<p>Şehinşah, 25 Aralık akşamı Bornova'daki Ooze Venue'da İzmirli dinleyicilerle buluşuyor. Başlangıç saati etkinlik sayfasında 22:00 ve 22:30 olarak iki farklı biçimde geçtiği için mekândan teyit edilmesi önerilir.</p>",
+      "kaynaklar": [{"ad": "izmirmag etkinlik sayfası", "url": "https://izmirmag.net/etkinlik/sehinsah-konseri-25-aralik-2026-ooze-venue/"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-04-kulali-the-wall-kadikoy-0301",
+      "baslik": "Kulalı – The Wall Kadıköy",
+      "tarih": "2027-01-03",
+      "saat": "21:00",
+      "sehir": "İstanbul",
+      "mekan": "The Wall Saloon & Performance Kadıköy",
+      "tur": "Konser",
+      "bilet": "https://www.biletimgo.com/etkinlik/kulali-konseri-34362",
+      "ozet": "Alternatif rock grubu Kulalı yeni yılın ilk pazarında Kadıköy'de.",
+      "aciklama": "<p>Alternatif rock grubu Kulalı, 3 Ocak pazar akşamı Kadıköy'deki The Wall sahnesinde. Kapılar 20:00'de açılıyor; erken bilet kontenjanı tükenmiş durumda.</p>",
+      "kaynaklar": [{"ad": "biletimGO etkinlik sayfası", "url": "https://www.biletimgo.com/etkinlik/kulali-konseri-34362"}],
+      "durum": "yayin"
+    }
+  ]
+}
