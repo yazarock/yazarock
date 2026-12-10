@@ -1,0 +1,65 @@
+{
+  "tarih": "2026-12-10",
+  "yazilar": [
+    {
+      "id": "2026-12-10-bolo-bolo-dikkat-kedi-var",
+      "baslik": "Beyoğlu'ndan progresif punk: Bolo Bolo'nun yeni şarkısı “Dikkat Kedi Var!”",
+      "ozet": "Gamze Koba ve Cevdet Alanbay'ın ikilisi Bolo Bolo, mizahla protestoyu yan yana koyan yeni şarkısı “Dikkat Kedi Var!”ı Tamar Records etiketiyle yayımladı.",
+      "icerik": "<p>İstanbul Beyoğlu çıkışlı Bolo Bolo, yeni şarkısı <em>Dikkat Kedi Var!</em>'ı Tamar Records aracılığıyla dinleyiciye sundu. Şarkıya bir de klip eşlik ediyor. Kendi müziğini “progresif punk” diye tanımlayan grup, bu kez absürt ve kaotik bir hikâyeyi punk enerjisiyle anlatmayı seçmiş; sözlerde özgürlük, sıkışmışlık hissi ve kaçış arzusu öne çıkıyor.</p><p>Bolo Bolo 2022'de Gamze Koba'nın deneysel bir solo projesi olarak doğdu; 2023'te Cevdet Alanbay'ın katılımıyla ikiliye dönüştü. İş bölümü net: sözler Koba'dan geliyor, besteler ve tüm enstrümanların canlı kaydı Alanbay'dan. Grubun kayıtlarının miksini ve mastering'ini de yine Alanbay üstleniyor. Yeni şarkıda bas gitarda Metecan Mete konuk olarak yer alıyor.</p><p>Mizahı protestonun bir aracı olarak kullanan, işini baştan sona kendi imkânlarıyla çıkaran bu küçük ekip, Beyoğlu'nun bağımsız sahnesinden takip etmeye değer bir isim. Şarkı dijital platformlarda dinlenebiliyor.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": [
+        "Bolo Bolo",
+        "Punk",
+        "Progresif Punk",
+        "Tamar Records",
+        "İstanbul",
+        "Bağımsız Sahne"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Rotka",
+          "url": "https://rotka.org/bolo-bolodan-mizah-ve-punk-enerjisiyle-beslenen-kaotik-bir-anlati-dikkat-kedi-var/"
+        }
+      ],
+      "durum": "yayin"
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "2026-12-10-yuksek-sadakat-zorlu-psm-1701",
+      "baslik": "Yüksek Sadakat – Zorlu PSM Turkcell Sahnesi",
+      "tarih": "2027-01-17",
+      "saat": "21:00",
+      "sehir": "İstanbul",
+      "mekan": "Zorlu PSM Turkcell Sahnesi",
+      "tur": "Konser",
+      "bilet": "https://www.eventworld.com/yuksek-sadakat-istanbul-tickets-17-01-2027/event/627504",
+      "aciklama": "<p>Yüksek Sadakat yeni yılın ilk büyük İstanbul konserinde Zorlu PSM'de.</p>",
+      "kaynaklar": [
+        {
+          "ad": "Eventworld",
+          "url": "https://www.eventworld.com/yuksek-sadakat-istanbul-tickets-17-01-2027/event/627504"
+        }
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-10-yuksek-sadakat-holly-stone-eskisehir-2201",
+      "baslik": "Yüksek Sadakat – Holly Stone Performance Hall Eskişehir",
+      "tarih": "2027-01-22",
+      "saat": "22:00",
+      "sehir": "Eskişehir",
+      "mekan": "Holly Stone Performance Hall Eskişehir",
+      "tur": "Konser",
+      "bilet": "https://www.eventworld.com/yuksek-sadakat-eskisehir-tickets-22-01-2027/event/601433",
+      "aciklama": "<p>Yüksek Sadakat ocak ayında Eskişehir'e uğruyor.</p>",
+      "kaynaklar": [
+        {
+          "ad": "Eventworld",
+          "url": "https://www.eventworld.com/yuksek-sadakat-eskisehir-tickets-22-01-2027/event/601433"
+        }
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
