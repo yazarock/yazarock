@@ -1,0 +1,58 @@
+{
+  "tarih": "2026-12-11",
+  "yazilar": [
+    {
+      "id": "2026-12-11-ankara-underground-hafta-sonu",
+      "baslik": "Ankara'da ağır bir hafta sonu: Hazardous, Omitten ve Kaptan Kadavra 19-20 Aralık'ta sahnede",
+      "ozet": "Başkentin metal sahnesi Aralık'ın üçüncü hafta sonunu iki geceye yayıyor: 19 Aralık'ta Haymatlos Mekan'da dört grup, 20 Aralık'ta SoldOut Performance Hall Ankara'da Kaptan Kadavra ve I Deny.",
+      "icerik": "<p>Ankara'da yeraltı metali takip edenler için 19-20 Aralık hafta sonu dolu geçecek. Ağır Mekan'ın konser listesine göre 19 Aralık Cumartesi saat 21.00'de Kavaklıdere'deki Haymatlos Mekan'da <strong>Hazardous</strong>, <strong>Omitten</strong>, <strong>Wrackpact</strong> ve <strong>Habis</strong> aynı geceyi paylaşıyor. Ertesi akşam, 20 Aralık Pazar 21.00'de ise SoldOut Performance Hall Ankara'da <strong>Kaptan Kadavra</strong> ile <strong>I Deny</strong> sahneye çıkıyor.</p><p>Hazardous, ilk uzunçalarını <em>Let There Be Dark</em> adıyla 2025'te yayımlayan İstanbullu bir thrash metal grubu. Kaptan Kadavra ise 2020'de Ankara'da kurulan, groove, doom ve death metali harmanlayan bir ekip; ikinci albümleri <em>Mental Yara</em> 2023'ün başında çıkmıştı. İki grup bu yılın mart ayında da Ankaralı heavy psych grubu Strider'la birlikte başkentte ortak bir konser vermişti.</p><p>Hafta sonunun diğer isimleri Omitten, Wrackpact, Habis ve I Deny hakkında henüz ayrıntılı bilgiye ulaşamadık; mekâna gitmeden önce grupların sayfalarına göz atmak iyi bir keşif fırsatı olabilir. Bilet ve saat ayrıntıları değişebileceği için mekânların ve organizatörlerin duyurularını takip etmenizi öneririz.</p>",
+      "kategori": "Konser Duyurusu",
+      "etiketler": ["Kaptan Kadavra", "Hazardous", "Omitten", "Ankara", "Metal", "Yerel Sahne"],
+      "kaynaklar": [
+        {"ad": "Ağır Mekan – Ankara konserleri", "url": "https://agirmekan.com/konserler/ankara/"},
+        {"ad": "mticket – Kaptan Kadavra, Strider, Hazardous (Mart 2026)", "url": "https://mticket.com.tr/en/ankara/kaptan-kadavra-strider-hazardous-ankara-3451.html"},
+        {"ad": "Gotobeat – Kaptan Kadavra", "url": "https://gotobeat.com/artist/kaptan-kadavra"}
+      ]
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "2026-12-11-pinhani-jolly-joker-ankara-1212",
+      "baslik": "Pinhani – Jolly Joker Ankara",
+      "tarih": "2026-12-12",
+      "saat": "21:00",
+      "sehir": "Ankara",
+      "mekan": "Jolly Joker Ankara",
+      "tur": "Konser",
+      "bilet": "https://biletinial.com/tr-tr/muzik/pinhani-jj",
+      "aciklama": "<p>2006'dan bu yana yolda olan İstanbullu alternatif rock grubu Pinhani, cumartesi akşamı Kavaklıdere'de.</p>",
+      "kaynaklar": [{"ad": "Ağır Mekan etkinlik sayfası", "url": "https://agirmekan.com/events/event/990015264-pinhani/"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-11-ayna-tepe-prime-ankara-1712",
+      "baslik": "Ayna – Tepe Prime Ankara",
+      "tarih": "2026-12-17",
+      "saat": "21:00",
+      "sehir": "Ankara",
+      "mekan": "Tepe Prime Ankara",
+      "tur": "Konser",
+      "bilet": "https://biletinial.com/tr-tr/muzik/ayna-konserii",
+      "aciklama": "<p>1997'den bu yana sahnelerde olan Ayna, bilinen şarkılarıyla Ankara'da.</p>",
+      "kaynaklar": [{"ad": "Ağır Mekan etkinlik sayfası", "url": "https://agirmekan.com/events/event/990018015-ayna-konseri/"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-11-touche-dorock-xl-kadikoy-2001",
+      "baslik": "Touché – Dorock XL Kadıköy",
+      "tarih": "2027-01-20",
+      "saat": "21:30",
+      "sehir": "İstanbul",
+      "mekan": "Dorock XL Kadıköy",
+      "tur": "Konser",
+      "bilet": "https://www.bubilet.com.tr/istanbul/etkinlik/touche",
+      "kaynaklar": [{"ad": "Bubilet", "url": "https://www.bubilet.com.tr/istanbul/etkinlik/touche"}],
+      "durum": "yayin"
+    }
+  ]
+}
