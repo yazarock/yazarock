@@ -1,0 +1,44 @@
+{
+  "tarih": "2026-12-12",
+  "yazilar": [
+    {
+      "id": "2026-12-12-karton-aci-ve-gozyasi-ep",
+      "baslik": "Karton'dan dört şarkılık EP: Acı ve Gözyaşı yayında, lansman 16 Aralık'ta Kadıköy'de",
+      "ozet": "Rock üçlüsü Karton, sonbahardan bu yana teklilerle haber verdiği Acı ve Gözyaşı EP'sini 11 Aralık'ta dijital platformlara taşıdı. Grup, EP'yi 16 Aralık akşamı Rock'n Rolla Live Kadıköy'de sahneye çıkaracak.",
+      "icerik": "<p>İlkay Sarpay (gitar, vokal), Burak Havuk (bas) ve Fatih Tekeli'den (davul) oluşan rock üçlüsü Karton, dört şarkılık <em>Acı ve Gözyaşı</em> EP'sini 11 Aralık'ta tüm dijital platformlarda yayımladı. EP'ye adını veren şarkı eylülde, “Al Beni” ise ekim sonunda tekli olarak çıkmıştı; “Seni Nasıl Da Çok” ve “Dünyanın En Güzel Kızı” ilk kez EP ile dinleyiciye ulaştı.</p><p>Grubun kökleri bağımsız sahnede: Sarpay daha önce Soygun ve Prenslerin Öcü'nde, Havuk ise L.e.s.s.'te çalmıştı. Söz ve müzikleri gruba ait şarkılarda 2000'lerin Türkçe rock'ından beslenen, dolaysız ve konuşur gibi bir anlatım öne çıkıyor. Kayıp, özlem, pişmanlık ve her şeye rağmen yola devam etmek EP'nin ortak temaları; “Seni Nasıl Da Çok” ayrılık temasını funk rock esintili, hareketli bir yapıyla işliyor. Miks ve mastering Burak Tanyolaç'a, kapak tasarımı Sevgi Demir'e ait. Dört şarkının videoları da tekrar eden figür ve sahnelerle birbirine bağlanıyor.</p><p>Karton, EP'nin lansman konserini 16 Aralık Çarşamba akşamı Kadıköy'deki Rock'n Rolla Live'da verecek. Duyurulara göre biletler kapıda satılacak.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": ["Karton", "Türkçe Rock", "Alternatif Rock", "EP", "Kadıköy"],
+      "kaynaklar": [
+        {"ad": "Rotka", "url": "https://rotka.org/kartondan-dort-sarkilik-yeni-ep-aci-ve-gozyasi/"},
+        {"ad": "Kapak Magazin", "url": "https://kapakmagazin.com/karton-dort-sarkilik-yeni-epsi-aci-ve-gozyasini-yayimladi/"},
+        {"ad": "Musiki", "url": "https://musiki.co/karton-dan-yeni-ep-aci-ve-gozyasi/"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-12-melis-karaduman-melis-mp3",
+      "baslik": "Melis Karaduman'dan 2000'lerin Türkçe rock'ına selam: melis.mp3 EP'si yayında",
+      "ozet": "Alternatif sahneden Melis Karaduman, dört şarkılık melis.mp3 EP'sini 11 Aralık'ta yayımladı. Blues rock dokunuşlu EP'de Vera'dan Arel Koray Nalbant ve OD Band da yer alıyor.",
+      "icerik": "<p>Alternatif çizgide üreten Melis Karaduman, dört şarkılık <em>melis.mp3</em> EP'sini 11 Aralık'ta DART Music Co. etiketiyle yayımladı. Adıyla da 2000'lerin dijital müzik dönemine göz kırpan EP, o yılların Türkçe rock'ını ve blues rock tınılarını bugüne taşımayı amaçlıyor.</p><p>EP'nin öne çıkan şarkısı “Kırık Kalplere”nin söz ve müziği Karaduman'a, düzenlemesi Perham Atabay'a ait; klibini Berkay Öktem yönetti, görüntü yönetmenliğini Berkin Üregen üstlendi. Kayıtlarda Vera'nın Arel Koray Nalbant'ı ve geçen hafta yeni teklisiyle andığımız OD Band da konuk olarak bulunuyor. Şarkılar yoğun aşk, modern hayatın kaygıları ve içe dönük bir başkaldırı etrafında dönüyor.</p><p>Bağımsız sahnede kadın vokallerin rock'a yeniden yöneldiği bir dönemde <em>melis.mp3</em>, nostaljiyi yeni bir kuşağın diliyle buluşturma denemesi olarak dikkat çekiyor. EP tüm dijital platformlarda dinlenebiliyor.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": ["Melis Karaduman", "OD Band", "Türkçe Rock", "Blues Rock", "EP"],
+      "kaynaklar": [
+        {"ad": "Rotka", "url": "https://rotka.org/2000ler-turkce-rock-ruhu-melis-karaduman-ile-geri-donuyor-melis-mp3-epsi-yayinda/"}
+      ],
+      "durum": "yayin"
+    }
+  ],
+  "etkinlikler": [
+    {"id": "2026-12-12-baba-mustache-cliff-1612", "baslik": "Baba Mustache – Cliff Venue", "tarih": "2026-12-16", "saat": "21:00", "sehir": "İzmir", "mekan": "Cliff Venue", "tur": "Konser", "bilet": "https://izmirmag.net/etkinlik/baba-mustache-16-aralik-2026-cliff-venue/", "ozet": "Barış Manço ve Selda Bağcan çizgisini sürdüren Anadolu rock grubu Bornova'da.", "kaynaklar": [{"ad": "İzmirMag konser takvimi", "url": "https://izmirmag.net/konserler/"}], "durum": "yayin"},
+    {"id": "2026-12-12-gripin-nhkm-ankara-1612", "baslik": "Gripin – Yenimahalle Nazım Hikmet Kültür Merkezi", "tarih": "2026-12-16", "saat": "20:30", "sehir": "Ankara", "mekan": "Yenimahalle Nazım Hikmet Kültür Merkezi, Genco Erkal Sahnesi", "tur": "Konser", "bilet": "https://www.bubilet.com.tr/ankara/etkinlik/-gripin-konseri-", "kaynaklar": [{"ad": "Bubilet", "url": "https://www.bubilet.com.tr/ankara/etkinlik/-gripin-konseri-"}], "durum": "yayin"},
+    {"id": "2026-12-12-absans-hipnoz-hayal-et-haymatlos-1612", "baslik": "Absans, Hipnoz, Hayal Et – Haymatlos", "tarih": "2026-12-16", "saat": "20:30", "sehir": "Ankara", "mekan": "Haymatlos", "tur": "Konser", "bilet": "https://bilettakvimi.com/ankara/absans-hipnoz-hayal-et-16-aralik-2026", "ozet": "Ankara'nın yeraltından üç grup aynı gecede.", "kaynaklar": [{"ad": "Bilet Takvimi", "url": "https://bilettakvimi.com/ankara/absans-hipnoz-hayal-et-16-aralik-2026"}], "durum": "yayin"},
+    {"id": "2026-12-12-pera-soldout-ankara-1612", "baslik": "Pera – SoldOut Performance Hall Ankara", "tarih": "2026-12-16", "saat": "22:00", "sehir": "Ankara", "mekan": "SoldOut Performance Hall Ankara", "tur": "Konser", "bilet": "https://bilettakvimi.com/ankara/pera-16-aralik-2026", "kaynaklar": [{"ad": "Bilet Takvimi", "url": "https://bilettakvimi.com/ankara/pera-16-aralik-2026"}], "durum": "yayin"},
+    {"id": "2026-12-12-son-ucurtma-tepe-prime-2012", "baslik": "Son Uçurtma – IF Performance Hall Tepe Prime", "tarih": "2026-12-20", "saat": "21:00", "sehir": "Ankara", "mekan": "IF Performance Hall Tepe Prime", "tur": "Konser", "bilet": "https://oazis.app/tr/event/son-ucurtma-10-yil-konseri-2026-12-20", "ozet": "Grubun 10. yıl konseri.", "kaynaklar": [{"ad": "Oazis", "url": "https://oazis.app/tr/event/son-ucurtma-10-yil-konseri-2026-12-20"}], "durum": "yayin"},
+    {"id": "2026-12-12-rubato-mahsus-sahne-0201", "baslik": "Rubato – Mahsus Sahne", "tarih": "2027-01-02", "saat": "22:30", "sehir": "İstanbul", "mekan": "Mahsus Sahne", "tur": "Konser", "bilet": "https://bilettakvimi.com/istanbul/rubato-02-ocak-2027", "kaynaklar": [{"ad": "Bilet Takvimi", "url": "https://bilettakvimi.com/istanbul/rubato-02-ocak-2027"}], "durum": "yayin"},
+    {"id": "2026-12-12-od-band-blind-0701", "baslik": "OD Band – Blind İstanbul", "tarih": "2027-01-07", "saat": "20:00", "sehir": "İstanbul", "mekan": "Blind İstanbul", "tur": "Konser", "bilet": "https://bilettakvimi.com/istanbul/od-band-07-ocak-2027", "kaynaklar": [{"ad": "Bilet Takvimi", "url": "https://bilettakvimi.com/istanbul/od-band-07-ocak-2027"}], "durum": "yayin"},
+    {"id": "2026-12-12-duman-congresium-0801", "baslik": "Duman – Congresium Ankara", "tarih": "2027-01-08", "saat": "21:00", "sehir": "Ankara", "mekan": "Congresium Ankara", "tur": "Konser", "bilet": "https://www.bubilet.com.tr/ankara/etkinlik/duman-ankara", "kaynaklar": [{"ad": "Bubilet", "url": "https://www.bubilet.com.tr/ankara/etkinlik/duman-ankara"}], "durum": "yayin"},
+    {"id": "2026-12-12-son-feci-bisiklet-paribu-art-0801", "baslik": "Son Feci Bisiklet – Paribu Art", "tarih": "2027-01-08", "sehir": "İstanbul", "mekan": "Paribu Art", "tur": "Konser", "bilet": "https://www.ticketle.com.tr/son-feci-bisiklet-istanbul-tickets-08-01-2027/event/827529", "kaynaklar": [{"ad": "Ticketle", "url": "https://www.ticketle.com.tr/son-feci-bisiklet-istanbul-tickets-08-01-2027/event/827529"}], "durum": "yayin"},
+    {"id": "2026-12-12-kum-hayal-kahvesi-izmir-1001", "baslik": "Kum – Hayal Kahvesi İzmir", "tarih": "2027-01-10", "saat": "21:30", "sehir": "İzmir", "mekan": "Hayal Kahvesi İzmir", "tur": "Konser", "bilet": "https://bilettakvimi.com/izmir/kum-10-ocak-2027", "ozet": "Grubun “Son Turne” başlıklı konser serisinin İzmir durağı.", "kaynaklar": [{"ad": "Bilet Takvimi", "url": "https://bilettakvimi.com/izmir/kum-10-ocak-2027"}], "durum": "yayin"},
+    {"id": "2026-12-12-seksendort-hayal-kahvesi-izmir-2301", "baslik": "Seksendört – Hayal Kahvesi İzmir", "tarih": "2027-01-23", "saat": "22:00", "sehir": "İzmir", "mekan": "Hayal Kahvesi İzmir", "tur": "Konser", "bilet": "https://bilettakvimi.com/izmir/seksendort-23-ocak-2027", "kaynaklar": [{"ad": "Bilet Takvimi İzmir Ocak 2027", "url": "https://bilettakvimi.com/takvim/izmir/konser/ay/ocak-2027"}], "durum": "yayin"}
+  ]
+}
