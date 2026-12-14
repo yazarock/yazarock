@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-14",
+  "yazilar": [],
+  "etkinlikler": [
+    {
+      "id": "2026-12-14-reckol-ooze-venue-izmir-1301",
+      "baslik": "Reckol – Ooze Venue",
+      "tarih": "2027-01-13",
+      "saat": "22:00",
+      "sehir": "İzmir",
+      "mekan": "Ooze Venue",
+      "tur": "Konser",
+      "bilet": "https://bilettakvimi.com/izmir/reckol-13-ocak-2027",
+      "ozet": "Reckol ocak ortasında Bornova'daki Ooze Venue'da.",
+      "aciklama": "<p>Reckol, yeni yılın ilk haftalarında İzmir'e uğruyor: grup 13 Ocak Çarşamba akşamı Bornova'daki Ooze Venue sahnesinde. Grup bir hafta sonra İstanbul'da da Dorock XL Kadıköy'de çalacak.</p>",
+      "kaynaklar": [
+        {"ad": "Bilet Takvimi – Reckol İzmir", "url": "https://bilettakvimi.com/izmir/reckol-13-ocak-2027"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-14-reckol-dorock-xl-kadikoy-2101",
+      "baslik": "Reckol – Dorock XL Kadıköy",
+      "tarih": "2027-01-21",
+      "saat": "20:00",
+      "sehir": "İstanbul",
+      "mekan": "Dorock XL Kadıköy",
+      "tur": "Konser",
+      "bilet": "https://www.bubilet.com.tr/istanbul/etkinlik/reckol-konseri-",
+      "ozet": "Reckol 21 Ocak'ta Kadıköy'de.",
+      "aciklama": "<p>Reckol, İzmir konserinin ardından 21 Ocak Perşembe akşamı İstanbul'da, Dorock XL Kadıköy'de sahneye çıkıyor.</p>",
+      "kaynaklar": [
+        {"ad": "Bubilet – Reckol Konseri", "url": "https://www.bubilet.com.tr/istanbul/etkinlik/reckol-konseri-"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-14-tnk-dorock-xl-kadikoy-1301",
+      "baslik": "TNK – Dorock XL Kadıköy",
+      "tarih": "2027-01-13",
+      "saat": "22:00",
+      "sehir": "İstanbul",
+      "mekan": "Dorock XL Kadıköy",
+      "tur": "Konser",
+      "bilet": "https://www.bubilet.com.tr/istanbul/etkinlik/tnk-konseri---",
+      "ozet": "TNK ocakta yeniden Kadıköy'de.",
+      "aciklama": "<p>TNK, 15 Ocak'taki İzmir konserinden iki gün önce, 13 Ocak Çarşamba akşamı Dorock XL Kadıköy'de İstanbullu dinleyicileriyle buluşuyor.</p>",
+      "kaynaklar": [
+        {"ad": "Bubilet – TNK Konseri", "url": "https://www.bubilet.com.tr/istanbul/etkinlik/tnk-konseri---"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-14-sufle-hayal-kahvesi-izmir-1501",
+      "baslik": "Sufle – İzmir Hayal Kahvesi",
+      "tarih": "2027-01-15",
+      "saat": "22:00",
+      "sehir": "İzmir",
+      "mekan": "İzmir Hayal Kahvesi",
+      "tur": "Konser",
+      "bilet": "https://bilettakvimi.com/izmir/sufle-15-ocak-2027",
+      "ozet": "Sufle 15 Ocak'ta Konak'taki Hayal Kahvesi'nde.",
+      "aciklama": "<p>2012'den beri çalan Sufle, 6 Ocak'taki Kadıköy konserinin ardından 15 Ocak Cuma akşamı İzmir Hayal Kahvesi'nde sahne alıyor.</p>",
+      "kaynaklar": [
+        {"ad": "Bilet Takvimi – Sufle İzmir", "url": "https://bilettakvimi.com/izmir/sufle-15-ocak-2027"}
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
