@@ -16,7 +16,7 @@ add_action('add_meta_boxes_grup',function(){
 });
 function yr_kesif_kutu($p){
 	wp_nonce_field('yr_kesif','yr_kn');$on=(bool)get_post_meta($p->ID,'_yr_kesif',true);
-	echo '<label><input type="checkbox" name="yr_kesif" value="1"'.checked($on,true,false).'> Ana sayfada <b>Haftanın Keşfi</b> olarak göster</label><p class="description">En son işaretlenen grup gösterilir.</p>';
+	echo '<label><input type="checkbox" name="yr_kesif" value="1"'.checked($on,true,false).'> Ana sayfada <b>Haftanın Keşfi</b> olarak göster</label><p class="description">En son işaretlenen grup gösterilir. Önizlemeli ve inceleme yazısı seçmeli yol: <a href="'.esc_url(admin_url('admin.php?page=yr-kesif&grup='.$p->ID)).'">Haftanın Keşfi sayfası</a>.</p>';
 }
 add_action('save_post_grup',function($id){
 	if(!isset($_POST['yr_kn'])||!wp_verify_nonce($_POST['yr_kn'],'yr_kesif')||(defined('DOING_AUTOSAVE')&&DOING_AUTOSAVE)||!current_user_can('edit_post',$id))return;
@@ -26,10 +26,10 @@ add_filter('manage_grup_posts_columns',function($c){$c['yr_kesif']='Keşif';retu
 add_action('manage_grup_posts_custom_column',function($c,$id){if($c==='yr_kesif'&&get_post_meta($id,'_yr_kesif',true))echo '★';},10,2);
 
 /* Grup kartı (büyük: Haftanın Keşfi, küçük: röportaj altındaki kutu) */
-function yr_grup_kart($id,$buyuk=false,$etiket=''){
+function yr_grup_kart($id,$buyuk=false,$etiket='',$yazi=null){/* $yazi: önizlemede kayıtlı inceleme yazısının yerine (0 = yok) */
 	$p=get_post($id);if(!$p||$p->post_type!=='grup'||$p->post_status!=='publish')return;
 	$url=get_permalink($p);$alt=yr_join(yr_meta('stil',$id),yr_meta('kurulus',$id));
-	$yz=$buyuk?(int)get_post_meta($id,'_yr_kesif_yazi',true):0;if($yz&&get_post_status($yz)!=='publish')$yz=0;/* Keşif kutusunda öne çıkan inceleme yazısı */
+	$yz=$buyuk?($yazi!==null?(int)$yazi:(int)get_post_meta($id,'_yr_kesif_yazi',true)):0;if($yz&&get_post_status($yz)!=='publish')$yz=0;/* Keşif kutusunda öne çıkan inceleme yazısı */
 	$img=(!has_post_thumbnail($id)&&$yz&&has_post_thumbnail($yz))?yr_cover($yz,'large'):yr_cover($id,$buyuk?'large':'medium_large');
 	echo '<div class="gkart'.($buyuk?' buyuk':'').'"><a class="gk-img" href="'.esc_url($yz?get_permalink($yz):$url).'" tabindex="-1" aria-hidden="true">'.$img.'</a><div class="gk-in">';
 	if($buyuk){if(yr_t('kesif_pill')!=='')echo '<span class="pill">'.esc_html(yr_t('kesif_pill')).'</span>';}else echo '<span class="gk-k">'.esc_html($etiket!==''?$etiket:'Röportaj yapılan grup').'</span>';
