@@ -1,0 +1,38 @@
+{
+  "tarih": "2026-12-18",
+  "yazilar": [
+    {
+      "id": "2026-12-18-ayyuka-anason-radyo-album",
+      "baslik": "Ayyuka'nın yedi yıllık aradan sonraki albümü Anason Radyo dijitalde; 23 Ocak'ta Gevende'yle Zorlu PSM'de",
+      "ozet": "Eskişehir çıkışlı enstrümantal grup Ayyuka, 2019'daki Maslak Halayı'ndan sonraki ilk uzunçalarını 18 Aralık'ta dijital platformlara taşıyor. Albümün İstanbul'daki ilk büyük buluşması 23 Ocak'ta Gevende ile ortak gecede.",
+      "icerik": "<p><strong>Ayyuka</strong>'nın beşinci stüdyo albümü <em>Anason Radyo</em>, Neden Özel? bülteninin aktardığına göre 18 Aralık itibarıyla dijital platformlara geliyor. Albümle aynı adı taşıyan şarkı ve <em>Çilli</em> kasımdan beri yayındaydı; kayıt bir süredir grubun Bandcamp sayfasından da dinlenebiliyordu. Bu, grubun 2019 tarihli <em>Maslak Halayı</em>'ndan sonraki ilk uzunçaları.</p><p>Tamamen enstrümantal olan albüm, Ayyuka'nın psikedelik rock zeminine surf, funk, dub ve afrobeat dokunuşlarını, yetmişlerin Anadolu ezgilerini ve yer yer arabesk renkleri ekleyen çizgisini sürdürüyor. Kayıtlar tek bir stüdyoda değil; Dalyan, Berlin, Eskişehir, Stockholm, Palermo ve İstanbul arasında, pandemi döneminde benimsenen odadan odaya çalışma yöntemiyle yapılmış. Davul kayıtlarında Doğu Berlin'deki Funkhaus'ta ABD'li yapımcı Jeremy Black yer almış, miksi Tommaso Colliva, mastering'i Giovanni Versari üstlenmiş. Kadroda Özgür Yılmaz, Ahmet Kul, Altan Sebüktekin ve Alican Tezer var; dört şarkıda perküsyonda Güney Güvel eşlik ediyor.</p><p>Yeni şarkıları sahnede dinlemek isteyenler için ilk büyük İstanbul randevusu 23 Ocak 2027 Cumartesi. Ayyuka o akşam saat 21.00'de, yine Eskişehir'den çıkan progresif/füzyon grubu <strong>Gevende</strong> ile Zorlu PSM Turkcell Sahnesi'ni paylaşacak. Biletler Passo'da satışta.</p>",
+      "kategori": "Yeni Çıkış",
+      "etiketler": ["Ayyuka", "Gevende", "Anadolu Psikedelik", "Enstrümantal", "Yerel Sahne"],
+      "kaynaklar": [
+        {"ad": "Neden Özel? – Konfor alanımızda 2026'nın yerlileri", "url": "https://nedenozel.substack.com/p/1-konfor-alanmzda-2026nn-yerlileri"},
+        {"ad": "Eren Öztürk – Gevende & Ayyuka, Zorlu PSM", "url": "https://www.erenozturk.com.tr/konser/gevende-ayyuka/"},
+        {"ad": "Episode Dergi – Zorlu PSM Ocak 2027 programı", "url": "https://episodedergi.com/zorlu-psm-ocak-2027-etkinlik-programi/"}
+      ],
+      "durum": "yayin"
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "2026-12-18-gevende-ayyuka-zorlupsm-2301",
+      "baslik": "Gevende, Ayyuka – Zorlu PSM Turkcell Sahnesi",
+      "tarih": "2027-01-23",
+      "saat": "21:00",
+      "sehir": "İstanbul",
+      "mekan": "Zorlu PSM Turkcell Sahnesi",
+      "tur": "Konser",
+      "bilet": "https://www.passo.com.tr/tr/etkinlik/gevende-ayyuka-biletleri-zorlupsm-turkcell-sahnesi-passo/14024320",
+      "ozet": "Eskişehir'den çıkan iki enstrümantal/psikedelik grup aynı gecede.",
+      "aciklama": "<p>Progresif ve füzyon çizgisindeki Gevende ile yeni albümü <em>Anason Radyo</em>'yu yayımlayan Ayyuka, Zorlu PSM Turkcell Sahnesi'nde ortak bir gece veriyor. Konser ayakta ve 18 yaş sınırlı.</p>",
+      "kaynaklar": [
+        {"ad": "Konserbilet – Gevende & Ayyuka", "url": "https://konserbilet.com/etkinlikler/gevende-and-ayyuka-zorlu-psm-turkcell-sahnesi-2027-01-23-passo"},
+        {"ad": "Eren Öztürk – Gevende & Ayyuka", "url": "https://www.erenozturk.com.tr/konser/gevende-ayyuka/"}
+      ],
+      "durum": "yayin"
+    }
+  ]
+}
