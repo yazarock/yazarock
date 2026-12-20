@@ -1,0 +1,51 @@
+{
+  "tarih": "2026-12-20",
+  "yazilar": [],
+  "etkinlikler": [
+    {
+      "id": "2026-12-20-son-feci-bisiklet-factory-izmir-2512",
+      "baslik": "Son Feci Bisiklet – The Factory PSM",
+      "tarih": "2026-12-25",
+      "saat": "21:00",
+      "sehir": "İzmir",
+      "mekan": "The Factory PSM (Tarihi Havagazı Fabrikası)",
+      "tur": "Konser",
+      "bilet": "https://biletinial.com/tr-tr/muzik/son-feci-bisiklet-festival",
+      "ozet": "İstanbul indie rock grubu Son Feci Bisiklet yılbaşı haftasında İzmir'de.",
+      "aciklama": "<p>Son Feci Bisiklet, noel akşamı İzmir'deki The Factory PSM sahnesinde. Grubun ocaktaki İstanbul konserinden önce Ege'deki dinleyicileriyle buluşacağı gece saat 21:00'de başlıyor.</p>",
+      "kaynaklar": [{"ad": "Biletinial – Son Feci Bisiklet", "url": "https://biletinial.com/tr-tr/muzik/son-feci-bisiklet-festival"}],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-20-sufle-dorock-xl-0601",
+      "baslik": "Sufle – Dorock XL Kadıköy",
+      "tarih": "2027-01-06",
+      "saat": "22:00",
+      "sehir": "İstanbul",
+      "mekan": "Dorock XL Kadıköy",
+      "tur": "Konser",
+      "bilet": "https://www.biletix.com/etkinlik/6GD00/TURKIYE/tr",
+      "ozet": "Sufle yeni yılın ilk haftasında Kadıköy'de; 18 yaş sınırı var.",
+      "aciklama": "<p>Sufle, 6 Ocak Çarşamba gecesi Dorock XL Kadıköy'de sahneye çıkıyor. Grup bir hafta sonra İzmir'de de çalacak. Konser 22:00'de başlıyor ve 18 yaş sınırı uygulanıyor.</p>",
+      "kaynaklar": [
+        {"ad": "Konserebilet – Sufle, Dorock XL", "url": "https://www.konserebilet.com/konserler/sufle-2027-01-06-istanbul-dorock-xl"},
+        {"ad": "Songkick – Sufle, Dorock XL", "url": "https://songkick.com/concerts/43522702-sufle-at-dorock-xl"}
+      ],
+      "durum": "yayin"
+    },
+    {
+      "id": "2026-12-20-model-factory-izmir-3001",
+      "baslik": "MODEL – The Factory PSM",
+      "tarih": "2027-01-30",
+      "saat": "21:00",
+      "sehir": "İzmir",
+      "mekan": "The Factory PSM (Tarihi Havagazı Fabrikası)",
+      "tur": "Konser",
+      "bilet": "https://www.bubilet.com.tr/izmir/etkinlik/model-konseri-",
+      "ozet": "Türkçe alternatif rock'ın tanıdık isimlerinden MODEL, ocak sonunda İzmir'de.",
+      "aciklama": "<p>MODEL, 30 Ocak Cumartesi akşamı İzmir'deki Tarihi Havagazı Fabrikası içindeki The Factory PSM'de çalacak. Konser ayakta izlenecek ve saat 21:00'de başlıyor.</p>",
+      "kaynaklar": [{"ad": "Bubilet – MODEL Konseri", "url": "https://www.bubilet.com.tr/izmir/etkinlik/model-konseri-"}],
+      "durum": "yayin"
+    }
+  ]
+}
